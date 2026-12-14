@@ -1,0 +1,36 @@
+{
+  "java.diagnostic.filter": [
+    "**/GeneratedPluginRegistrant.java",
+    "*GeneratedPluginRegistrant.java",
+    "**/android/**",
+    "**/android/**/*.java",
+    "*android*.java",
+    "**/build/**"
+  ],
+  "java.import.exclusions": [
+    "**/node_modules/**",
+    "**/.metadata/**",
+    "**/archetype-resources/**",
+    "**/META-INF/maven/**",
+    "**/android/**",
+    "**/build/**",
+    "**/.dart_tool/**"
+  ],
+  "java.project.resourceFilters": [
+    "node_modules",
+    "\\.git",
+    "android",
+    "build",
+    "\\.dart_tool"
+  ],
+  "java.import.gradle.enabled": false,
+  "java.autobuild.enabled": false,
+  "java.errors.incompleteClasspath.severity": "ignore",
+  "files.exclude": {
+    "**/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java": true
+  },
+  "files.watcherExclude": {
+    "**/.dart_tool/**": true,
+    "**/build/**": true
+  }
+}

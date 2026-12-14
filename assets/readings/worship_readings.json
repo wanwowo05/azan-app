@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "collections": {
+    "al_mathurat": {
+      "title": "Al-Mathurat (Sughra)",
+      "subtitle": "Morning & evening protective remembrances compiled by Imam Hasan al-Banna",
+      "items": [
+        {
+          "id": "mat_1",
+          "category": "Morning & Evening",
+          "title": "Sayyidul Istighfar",
+          "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+          "transliteration": "Allahumma Anta Rabbi la ilaha illa Anta, khalaqtani wa ana 'abduka, wa ana 'ala 'ahdika wa wa'dika mastata'tu, a'udhu bika min sharri ma sana'tu, abu'u laka bini'matika 'alayya wa abu'u bidhanbi faghfir li fa innahu la yaghfirudh-dhunuba illa Anta.",
+          "translation": "O Allah, You are my Lord; there is no deity worthy of worship except You. You created me and I am Your servant, and I abide by Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favor upon me and acknowledge my sin, so forgive me, for none forgives sins except You.",
+          "repeatCount": 1
+        },
+        {
+          "id": "mat_2",
+          "category": "Morning & Evening",
+          "title": "Protection in Name of Allah",
+          "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+          "transliteration": "Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.",
+          "translation": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, All-Knowing.",
+          "repeatCount": 3
+        },
+        {
+          "id": "mat_3",
+          "category": "Morning & Evening",
+          "title": "Contentment with Islam",
+          "arabic": "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا وَرَسُولًا",
+          "transliteration": "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin nabiyyan wa rasula.",
+          "translation": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad as Prophet and Messenger.",
+          "repeatCount": 3
+        },
+        {
+          "id": "mat_4",
+          "category": "Morning & Evening",
+          "title": "Sufficiency & Reliance",
+          "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+          "transliteration": "HasbiyAllahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Azim.",
+          "translation": "Allah is sufficient for me; there is no deity except Him. Upon Him I rely, and He is the Lord of the Mighty Throne.",
+          "repeatCount": 7
+        },
+        {
+          "id": "mat_5",
+          "category": "Morning & Evening",
+          "title": "Morning / Evening Declaration",
+          "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا شَرِيكَ لَهُ لَا إِلَٰهَ إِلَّا هُوَ وَإِلَيْهِ النُّشُورُ",
+          "transliteration": "Asbahna wa asbahal-mulku lillahi wal-hamdu lillahi la sharika lahu la ilaha illa Huwa wa ilayhin-nushur.",
+          "translation": "We have entered the morning and the dominion belongs to Allah; all praise is for Allah without partner. None has the right to be worshipped but Him, and to Him is the resurrection.",
+          "repeatCount": 1
+        }
+      ]
+    },
+    "manzil": {
+      "title": "Manzil",
+      "subtitle": "Selected Quranic verses for spiritual protection and peace of heart",
+      "items": [
+        {
+          "id": "mnz_1",
+          "category": "Opening",
+          "title": "Al-Fatihah (1:1–7)",
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+          "transliteration": "Al-hamdu lillahi Rabbil-'alamin. Ar-Rahmanir-Rahim. Maliki yawmid-din. Iyyaka na'budu wa iyyaka nasta'in. Ihdinas-siratal-mustaqim.",
+          "translation": "All praise is due to Allah, Lord of the worlds. The Most Merciful, the Especially Merciful. Sovereign of the Day of Recompense. You alone we worship and You alone we ask for help. Guide us to the straight path.",
+          "repeatCount": 1
+        },
+        {
+          "id": "mnz_2",
+          "category": "Protection",
+          "title": "Ayat al-Kursi (2:255)",
+          "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+          "transliteration": "Allahu la ilaha illa Huwal-Hayyul-Qayyum. La ta'khudhuhu sinatun wa la nawm. Lahu ma fis-samawati wa ma fil-ard. Wasi'a kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifzuhuma wa Huwal-'Aliyyul-'Azim.",
+          "translation": "Allah — there is no deity except Him, the Ever-Living, Sustainer of all existence. Neither drowsiness overtakes Him nor sleep. His Kursi extends over the heavens and the earth, and their preservation never tires Him.",
+          "repeatCount": 1
+        },
+        {
+          "id": "mnz_3",
+          "category": "Protection",
+          "title": "Last Two Ayahs of Al-Baqarah (2:285–286)",
+          "arabic": "آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+          "transliteration": "Amanar-Rasulu bima unzila ilayhi mir-Rabbihi wal-mu'minun. Rabbana la tu'akhidhna in nasina aw akhta'na. Wa'fu 'anna waghfir lana warhamna, Anta Mawlana fansurna 'alal-qawmil-kafirin.",
+          "translation": "The Messenger and the believers have believed in what was revealed from their Lord. Our Lord, do not hold us accountable if we forget or err. Pardon us, forgive us, and have mercy upon us; You are our Protector.",
+          "repeatCount": 1
+        },
+        {
+          "id": "mnz_4",
+          "category": "Mu'awwidhat",
+          "title": "Al-Ikhlas, Al-Falaq & An-Nas",
+          "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+          "transliteration": "Qul HuwAllahu Ahad... Qul a'udhu bi-Rabbil-falaq... Qul a'udhu bi-Rabbin-nas...",
+          "translation": "Recite Surahs Al-Ikhlas (112), Al-Falaq (113), and An-Nas (114) three times each for comprehensive refuge in Allah.",
+          "repeatCount": 3
+        }
+      ]
+    },
+    "hisnul_muslim": {
+      "title": "Hisnul Muslim",
+      "subtitle": "Fortress of the Muslim — daily supplications from authentic Sunnah",
+      "items": [
+        {
+          "id": "hsn_1",
+          "category": "Waking & Sleep",
+          "title": "Upon Waking Up",
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "transliteration": "Al-hamdu lillahilladhi ahyana ba'da ma amatana wa ilayhin-nushur.",
+          "translation": "All praise is for Allah who gave us life after having taken it from us, and unto Him is the resurrection.",
+          "repeatCount": 1
+        },
+        {
+          "id": "hsn_2",
+          "category": "Travel & Leaving Home",
+          "title": "Leaving the Home",
+          "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "transliteration": "Bismillahi, tawakkaltu 'alallahi, wa la hawla wa la quwwata illa billah.",
+          "translation": "In the name of Allah, I place my trust in Allah; there is no might nor power except with Allah.",
+          "repeatCount": 1
+        },
+        {
+          "id": "hsn_3",
+          "category": "Masjid",
+          "title": "Entering the Masjid",
+          "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+          "transliteration": "Allahummaf-tah li abwaba rahmatik.",
+          "translation": "O Allah, open for me the gates of Your mercy.",
+          "repeatCount": 1
+        },
+        {
+          "id": "hsn_4",
+          "category": "Distress & Ease",
+          "title": "Supplication of Prophet Yunus (AS)",
+          "arabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+          "transliteration": "La ilaha illa Anta subhanaka inni kuntu minaz-zalimin.",
+          "translation": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+          "repeatCount": 3
+        },
+        {
+          "id": "hsn_5",
+          "category": "Waking & Sleep",
+          "title": "Before Sleeping",
+          "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "transliteration": "BismikAllahumma amutu wa ahya.",
+          "translation": "In Your name, O Allah, I die and I live.",
+          "repeatCount": 1
+        }
+      ]
+    },
+    "after_solah": {
+      "title": "After-Solah Remembrance",
+      "subtitle": "Prophetic wirid recited immediately after completing obligatory prayers",
+      "items": [
+        {
+          "id": "sol_1",
+          "category": "Istighfar",
+          "title": "Seeking Forgiveness (3x)",
+          "arabic": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ",
+          "transliteration": "Astaghfirullahal-'Azim",
+          "translation": "I seek the forgiveness of Allah the Almighty.",
+          "repeatCount": 3
+        },
+        {
+          "id": "sol_2",
+          "category": "Peace",
+          "title": "Allahumma Antas-Salam",
+          "arabic": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+          "transliteration": "Allahumma Antas-Salamu wa minkas-salamu, tabarakta ya Dhal-Jalali wal-Ikram.",
+          "translation": "O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of Majesty and Honor.",
+          "repeatCount": 1
+        },
+        {
+          "id": "sol_3",
+          "category": "Tasbih",
+          "title": "SubhanAllah (33x)",
+          "arabic": "سُبْحَانَ اللَّهِ",
+          "transliteration": "SubhanAllah",
+          "translation": "Glory be to Allah.",
+          "repeatCount": 33
+        },
+        {
+          "id": "sol_4",
+          "category": "Tahmid",
+          "title": "Alhamdulillah (33x)",
+          "arabic": "الْحَمْدُ لِلَّهِ",
+          "transliteration": "Alhamdulillah",
+          "translation": "All praise is due to Allah.",
+          "repeatCount": 33
+        },
+        {
+          "id": "sol_5",
+          "category": "Takbir",
+          "title": "Allahu Akbar (33x)",
+          "arabic": "اللَّهُ أَكْبَرُ",
+          "transliteration": "Allahu Akbar",
+          "translation": "Allah is the Greatest.",
+          "repeatCount": 33
+        },
+        {
+          "id": "sol_6",
+          "category": "Completion (100th)",
+          "title": "Tahlil Seal",
+          "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "La ilaha illAllahu wahdahu la sharika lahu, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir.",
+          "translation": "There is none worthy of worship except Allah alone, without partner. To Him belongs all sovereignty and praise, and He is over all things omnipotent.",
+          "repeatCount": 1
+        }
+      ]
+    },
+    "daily_dzikr": {
+      "title": "Daily Dzikr Reflections",
+      "subtitle": "Brief, high-reward remembrances for every moment of the day",
+      "items": [
+        {
+          "id": "dzk_1",
+          "category": "Light on the Tongue",
+          "title": "Two Beloved Phrases",
+          "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+          "transliteration": "SubhanAllahi wa bihamdihi, SubhanAllahil-'Azim.",
+          "translation": "Glory be to Allah and praise Him; Glory be to Allah the Supreme.",
+          "repeatCount": 10
+        },
+        {
+          "id": "dzk_2",
+          "category": "Gratitude",
+          "title": "Comprehensive Praise",
+          "arabic": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+          "transliteration": "Alhamdulillahi hamdan kathiran tayyiban mubarakan fih.",
+          "translation": "All praise is due to Allah — abundant, pure, and blessed praise.",
+          "repeatCount": 3
+        },
+        {
+          "id": "dzk_3",
+          "category": "Salawat",
+          "title": "Blessings Upon the Prophet (SAW)",
+          "arabic": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
+          "transliteration": "Allahumma salli wa sallim 'ala nabiyyina Muhammad.",
+          "translation": "O Allah, send peace and blessings upon our Prophet Muhammad.",
+          "repeatCount": 10
+        }
+      ]
+    }
+  }
+}

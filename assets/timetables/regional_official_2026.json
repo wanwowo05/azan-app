@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "authorities": {
+    "jakim": {
+      "name": "JAKIM (Jabatan Kemajuan Islam Malaysia)",
+      "country": "Malaysia",
+      "fajrAngle": 20.0,
+      "ishaAngle": 18.0,
+      "imsakLeadMinutes": 10,
+      "ihtiyatMinutes": {
+        "fajr": 2,
+        "sunrise": -1,
+        "dhuhr": 2,
+        "asr": 1,
+        "maghrib": 2,
+        "isha": 2
+      },
+      "zones": {
+        "WLY01": "Kuala Lumpur & Putrajaya",
+        "WLY02": "Labuan",
+        "SGR01": "Gombak, Petaling, Sepang, Hulu Langat, Hulu Selangor, Shah Alam",
+        "JHR02": "Johor Bahru, Kota Tinggi, Mersing, Kulai",
+        "PNG01": "Seluruh Negeri Pulau Pinang",
+        "PRK02": "Kuala Kangsar, Kinta, Perak Tengah",
+        "MLK01": "Seluruh Negeri Melaka",
+        "KDH01": "Kota Setar, Kubang Pasu, Pokok Sena",
+        "KTN01": "Bachok, Kota Bharu, Machang, Pasir Mas, Pasir Puteh, Tanah Merah, Tumpat",
+        "TRG01": "Kuala Terengganu, Marang, Kuala Nerus",
+        "PHG02": "Kuantan, Pekan, Rompin, Muadzam Shah",
+        "SBH07": "Kota Kinabalu, Ranau, Kota Belud, Tuaran, Penampang, Papar, Putatan",
+        "SWK08": "Kuching, Bau, Lundu, Samarahan"
+      }
+    },
+    "muis": {
+      "name": "MUIS (Majlis Ugama Islam Singapura)",
+      "country": "Singapore",
+      "fajrAngle": 20.0,
+      "ishaAngle": 18.0,
+      "imsakLeadMinutes": 10,
+      "ihtiyatMinutes": {
+        "fajr": 2,
+        "sunrise": -1,
+        "dhuhr": 2,
+        "asr": 1,
+        "maghrib": 2,
+        "isha": 2
+      },
+      "zones": {
+        "SGP01": "Republic of Singapore"
+      }
+    },
+    "kheu": {
+      "name": "KHEU (Kementerian Hal Ehwal Ugama Brunei)",
+      "country": "Brunei Darussalam",
+      "fajrAngle": 20.0,
+      "ishaAngle": 18.0,
+      "imsakLeadMinutes": 10,
+      "ihtiyatMinutes": {
+        "fajr": 2,
+        "sunrise": -1,
+        "dhuhr": 2,
+        "asr": 1,
+        "maghrib": 2,
+        "isha": 2
+      },
+      "zoneMinuteOffsets": {
+        "BRN01": 0,
+        "BRN02": 1,
+        "BRN03": 3
+      },
+      "zones": {
+        "BRN01": "Brunei-Muara & Temburong",
+        "BRN02": "Daerah Tutong (+1m)",
+        "BRN03": "Daerah Belait (+3m)"
+      }
+    },
+    "kemenag": {
+      "name": "KEMENAG RI (Kementerian Agama Republik Indonesia)",
+      "country": "Indonesia",
+      "fajrAngle": 20.0,
+      "ishaAngle": 18.0,
+      "imsakLeadMinutes": 10,
+      "ihtiyatMinutes": {
+        "fajr": 2,
+        "sunrise": -2,
+        "dhuhr": 2,
+        "asr": 2,
+        "maghrib": 2,
+        "isha": 2
+      },
+      "zones": {
+        "ID-JK": "DKI Jakarta",
+        "ID-JB": "Bandung (Jawa Barat)",
+        "ID-JI": "Surabaya (Jawa Timur)",
+        "ID-YO": "DI Yogyakarta",
+        "ID-SU": "Medan (Sumatera Utara)",
+        "ID-AC": "Banda Aceh",
+        "ID-SN": "Makassar (Sulawesi Selatan)",
+        "ID-BA": "Denpasar (Bali)"
+      }
+    },
+    "fianz": {
+      "name": "FIANZ (Federation of Islamic Associations of New Zealand)",
+      "country": "New Zealand",
+      "fajrAngle": 18.0,
+      "ishaAngle": 18.0,
+      "imsakLeadMinutes": 10,
+      "highLatitudeRule": "seventhOfNight",
+      "ihtiyatMinutes": {
+        "fajr": 0,
+        "sunrise": 0,
+        "dhuhr": 1,
+        "asr": 0,
+        "maghrib": 1,
+        "isha": 0
+      },
+      "zones": {
+        "NZ-AKL": "Auckland",
+        "NZ-WLG": "Wellington",
+        "NZ-CHC": "Christchurch",
+        "NZ-HLZ": "Hamilton",
+        "NZ-DUD": "Dunedin"
+      }
+    }
+  },
+  "officialSchedules": {
+    "WLY01": {
+      "2026-12-13": {"imsak": "05:37", "fajr": "05:47", "sunrise": "07:07", "dhuhr": "13:11", "asr": "16:33", "maghrib": "19:13", "isha": "20:27"},
+      "2026-12-14": {"imsak": "05:37", "fajr": "05:47", "sunrise": "07:08", "dhuhr": "13:12", "asr": "16:34", "maghrib": "19:13", "isha": "20:28"},
+      "2026-12-15": {"imsak": "05:38", "fajr": "05:48", "sunrise": "07:08", "dhuhr": "13:12", "asr": "16:34", "maghrib": "19:14", "isha": "20:28"},
+      "2026-12-16": {"imsak": "05:38", "fajr": "05:48", "sunrise": "07:09", "dhuhr": "13:13", "asr": "16:35", "maghrib": "19:14", "isha": "20:29"},
+      "2026-12-17": {"imsak": "05:39", "fajr": "05:49", "sunrise": "07:09", "dhuhr": "13:13", "asr": "16:35", "maghrib": "19:15", "isha": "20:29"},
+      "2026-12-18": {"imsak": "05:39", "fajr": "05:49", "sunrise": "07:10", "dhuhr": "13:14", "asr": "16:36", "maghrib": "19:15", "isha": "20:30"},
+      "2026-12-19": {"imsak": "05:40", "fajr": "05:50", "sunrise": "07:10", "dhuhr": "13:14", "asr": "16:36", "maghrib": "19:16", "isha": "20:30"},
+      "2026-12-20": {"imsak": "05:40", "fajr": "05:50", "sunrise": "07:11", "dhuhr": "13:15", "asr": "16:37", "maghrib": "19:16", "isha": "20:31"}
+    },
+    "SGP01": {
+      "2026-12-13": {"imsak": "05:27", "fajr": "05:37", "sunrise": "06:57", "dhuhr": "13:02", "asr": "16:25", "maghrib": "19:05", "isha": "20:19"},
+      "2026-12-14": {"imsak": "05:28", "fajr": "05:38", "sunrise": "06:58", "dhuhr": "13:02", "asr": "16:26", "maghrib": "19:06", "isha": "20:20"},
+      "2026-12-15": {"imsak": "05:28", "fajr": "05:38", "sunrise": "06:58", "dhuhr": "13:03", "asr": "16:26", "maghrib": "19:06", "isha": "20:20"},
+      "2026-12-16": {"imsak": "05:29", "fajr": "05:39", "sunrise": "06:59", "dhuhr": "13:03", "asr": "16:27", "maghrib": "19:07", "isha": "20:21"}
+    },
+    "BRN01": {
+      "2026-12-13": {"imsak": "04:50", "fajr": "05:00", "sunrise": "06:18", "dhuhr": "12:18", "asr": "15:40", "maghrib": "18:16", "isha": "19:30"},
+      "2026-12-14": {"imsak": "04:51", "fajr": "05:01", "sunrise": "06:19", "dhuhr": "12:19", "asr": "15:41", "maghrib": "18:17", "isha": "19:31"},
+      "2026-12-15": {"imsak": "04:51", "fajr": "05:01", "sunrise": "06:19", "dhuhr": "12:19", "asr": "15:41", "maghrib": "18:17", "isha": "19:31"},
+      "2026-12-16": {"imsak": "04:52", "fajr": "05:02", "sunrise": "06:20", "dhuhr": "12:20", "asr": "15:42", "maghrib": "18:18", "isha": "19:32"}
+    },
+    "ID-JK": {
+      "2026-12-13": {"imsak": "04:01", "fajr": "04:11", "sunrise": "05:31", "dhuhr": "11:49", "asr": "15:15", "maghrib": "18:04", "isha": "19:19"},
+      "2026-12-14": {"imsak": "04:02", "fajr": "04:12", "sunrise": "05:31", "dhuhr": "11:50", "asr": "15:16", "maghrib": "18:05", "isha": "19:20"},
+      "2026-12-15": {"imsak": "04:02", "fajr": "04:12", "sunrise": "05:32", "dhuhr": "11:50", "asr": "15:16", "maghrib": "18:05", "isha": "19:20"},
+      "2026-12-16": {"imsak": "04:03", "fajr": "04:13", "sunrise": "05:32", "dhuhr": "11:51", "asr": "15:17", "maghrib": "18:06", "isha": "19:21"}
+    },
+    "NZ-AKL": {
+      "2026-12-13": {"imsak": "03:49", "fajr": "03:59", "sunrise": "05:54", "dhuhr": "13:16", "asr": "17:14", "maghrib": "20:36", "isha": "22:31"},
+      "2026-12-14": {"imsak": "03:49", "fajr": "03:59", "sunrise": "05:54", "dhuhr": "13:17", "asr": "17:15", "maghrib": "20:37", "isha": "22:32"},
+      "2026-12-15": {"imsak": "03:50", "fajr": "04:00", "sunrise": "05:55", "dhuhr": "13:17", "asr": "17:15", "maghrib": "20:38", "isha": "22:33"},
+      "2026-12-16": {"imsak": "03:50", "fajr": "04:00", "sunrise": "05:55", "dhuhr": "13:18", "asr": "17:16", "maghrib": "20:38", "isha": "22:33"}
+    }
+  }
+}

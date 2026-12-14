@@ -1,0 +1,42 @@
+name: azan_app
+description: Minimalist, privacy-first offline Islamic prayer times and daily worship app inspired by iman Pro.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.3.2
+  sqflite: ^2.3.3+1
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  geolocator: ^13.0.2
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  audioplayers: ^6.1.0
+  sensors_plus: ^6.1.0
+  home_widget: ^0.7.0
+  url_launcher: ^6.3.1
+  intl: ^0.20.3
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/offline_cities.json
+    - assets/timetables/regional_official_2026.json
+    - assets/quran/quran_offline.json
+    - assets/readings/worship_readings.json
+    - assets/audio/subtle_wood_chime.wav
+    - assets/audio/subtle_dew_drop.wav
+    - assets/audio/short_azan_takbir.wav
